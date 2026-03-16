@@ -9,7 +9,7 @@ Claude Code Skill：生成 git commit message 并通过 `Co-Authored-By` trailer
 ## 项目结构
 
 - `SKILL.md` — Skill 定义文件（触发条件、流程、规则），是核心逻辑所在
-- `scripts/commit-stats.sh` — AI/Human commit 统计脚本（独立工具，不属于 Skill 流程）
+- `README.md` — 项目说明与使用指南
 
 ## 核心机制
 
