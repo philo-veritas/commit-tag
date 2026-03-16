@@ -5,12 +5,10 @@ Claude Code Skill：分析改动，生成中文 git commit message，并通过 `
 ## 安装
 
 ```bash
-# 方式一：symlink 到 skills 目录
-ln -s /path/to/commit-tag ~/.claude/skills/commit-tag
-
-# 方式二：直接复制
-cp -r /path/to/commit-tag ~/.claude/skills/commit-tag
+npx skills add philo-veritas/commit-tag
 ```
+
+运行后在交互界面中选择要安装的 coding agent（如 Claude Code、Cursor 等）即可。
 
 ## 使用
 
